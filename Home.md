@@ -38,7 +38,7 @@
 
 ### 브랜치 구조
 
-- `main` : main branch
+- `main` : default branch
 - `release` : 배포 branch
 - `develop` : 개발 branch
   - `dev-fe` : 프론트엔드 branch
@@ -56,7 +56,7 @@
 
 등 **그룹 협업에 관한 내용들!**
 
-### 노션
+### [노션](https://www.notion.so/hoonding/Second-Hand-Team-02-0e184cec473a4f308f9380e62b8c5039?pvs=4)
 
 - 각 클래스별 기술에 대한 내용들
 - 항상 위키에 업로드한다는 마인드로 노션 작성!
@@ -98,10 +98,6 @@
 피드백 전달 : 스크럼시간, 회의시간 때 진행, 상시 진행도 고려해봐야함.
 
 ### 5. 브랜치 - ISSUE 기반 개발
-
-https://github.com/mina-gwak/issue-tracker
-
-https://github.com/zbqmgldjfh/issue-tracker/issues?q=is%3Aissue+is%3Aclosed
 
 FE, BE, iOS feature별로 브랜치를 파서 진행한다.
 
