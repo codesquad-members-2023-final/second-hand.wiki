@@ -21,4 +21,4 @@
 # 🎙️ 회고
 
 # 📚 기타 기록
-- [230605(월) 프로젝트 시작!](https://github.com/codesquad-members-2023-final/second-hand/wiki/%5B230605(%EC%9B%94)%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%8B%9C%EC%9E%91!)
+- [230605(월) 프로젝트 시작](https://github.com/codesquad-members-2023-final/second-hand2/wiki/230605(%EC%9B%94)-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%8B%9C%EC%9E%91)
