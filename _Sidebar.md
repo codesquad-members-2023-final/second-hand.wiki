@@ -10,7 +10,7 @@
 
 ☀️ **1주차**
 
-- [230607(수)]()
+- [230607(수)](https://github.com/masters2023-2nd-project-02/second-hand/wiki/230607(%1D%EC%88%98)-%EB%AA%A8%EB%8B%9D-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 ☀️ **2주차**
 
