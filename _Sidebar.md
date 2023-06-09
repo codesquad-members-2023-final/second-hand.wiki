@@ -22,7 +22,7 @@
 
 # 🎙️ 회고
 
-- [230609(금) 주간 회고](https://github.com/masters2023-2nd-project-02/second-hand/wiki/230609(%EA%B8%88)---%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0)
+- [230609(금)](https://github.com/masters2023-2nd-project-02/second-hand/wiki/230609(%EA%B8%88)---%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0)
 
 # 📚 기타 기록
 - [230605(월) 프로젝트 시작](https://github.com/codesquad-members-2023-final/second-hand2/wiki/230605(%EC%9B%94)-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%8B%9C%EC%9E%91)
