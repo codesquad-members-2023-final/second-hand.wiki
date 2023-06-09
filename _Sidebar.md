@@ -12,6 +12,7 @@
 
 - [230607(수)](https://github.com/masters2023-2nd-project-02/second-hand/wiki/230607(%1D%EC%88%98)-%EB%AA%A8%EB%8B%9D-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [230608(목)](https://github.com/masters2023-2nd-project-02/second-hand/wiki/230608(%EB%AA%A9)---%EB%AA%A8%EB%8B%9D-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [230609(금)](https://github.com/masters2023-2nd-project-02/second-hand/wiki/230609(%EA%B8%88)---%08%EB%AA%A8%EB%8B%9D-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 ☀️ **2주차**
 
