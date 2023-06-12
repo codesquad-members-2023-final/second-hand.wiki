@@ -16,6 +16,8 @@
 
 ☀️ **2주차**
 
+- [230612(월)](https://github.com/masters2023-2nd-project-02/second-hand/wiki/230612(%EC%9B%94)---%EB%AA%A8%EB%8B%9D-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+
 ☀️ **3주차**
 
 ☀️ **4주차**
