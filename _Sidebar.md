@@ -29,7 +29,7 @@
 
 # 데이터 모델링
 
-- [ERD]()
+- [ERD](https://github.com/masters2023-2nd-project-02/second-hand/wiki/ERD)
 - [EER](https://github.com/masters2023-2nd-project-02/second-hand/wiki/EER)
 
 # 📚 기타 기록
