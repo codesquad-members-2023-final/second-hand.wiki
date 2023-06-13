@@ -1,0 +1,1 @@
+![second hand EER](https://github.com/masters2023-2nd-project-02/second-hand/assets/85631282/d82bba03-5389-45ea-b410-37b5c42441f8)
