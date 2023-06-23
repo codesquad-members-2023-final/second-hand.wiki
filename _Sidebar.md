@@ -33,6 +33,7 @@
 # 🎙️ 회고
 
 - [230609(금)](https://github.com/masters2023-2nd-project-02/second-hand/wiki/230609(%EA%B8%88)---%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0)
+- [230623(금)](https://github.com/masters2023-2nd-project-02/second-hand/wiki/230623(%EA%B8%88))
 
 # 데이터 모델링
 
