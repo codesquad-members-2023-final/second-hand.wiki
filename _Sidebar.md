@@ -30,6 +30,8 @@
 
 ☀️ **4주차**
 
+- [230627(화)](https://github.com/masters2023-2nd-project-02/second-hand/wiki/230627(%ED%99%94)---%EB%AA%A8%EB%8B%9D-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+
 # 🎙️ 회고
 
 - [230609(금)](https://github.com/masters2023-2nd-project-02/second-hand/wiki/230609(%EA%B8%88)---%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0)
